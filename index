@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frost Interlude - Lineage 2 Server</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #f5f5f5;
+    }
+    header {
+      background: #1a1a1a;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #444;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #00ccff;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://i.ibb.co/PCbnWRZ/l2-bg.jpg') center/cover no-repeat;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2em;
+      color: #fff;
+    }
+    .hero p {
+      font-size: 1.2em;
+      color: #ccc;
+    }
+    .button {
+      display: inline-block;
+      background: #00ccff;
+      color: #000;
+      padding: 12px 24px;
+      margin-top: 20px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    footer {
+      background: #1a1a1a;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      border-top: 1px solid #444;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Frost Interlude</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="https://discord.gg/YOUR-DISCORD" target="_blank">Discord</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>Classic Interlude - No Pay to Win</h2>
+    <p>Server Rates: x5 | Auto Register Enabled</p>
+    <a class="button" href="#download">Join Now</a>
+  </div>
+
+  <section id="about">
+    <h2>About Frost</h2>
+    <p>Frost is a Lineage 2 Interlude private server focused on classic gameplay, fair PvP, and a non-pay-to-win philosophy. We welcome all players to join our dedicated community and relive the old-school L2 experience.</p>
+  </section>
+
+  <section id="features">
+    <h2>Server Features</h2>
+    <ul>
+      <li>Interlude Chronicle</li>
+      <li>Rates: x5 EXP/SP/Adena</li>
+      <li>No Pay-to-Win Donations</li>
+      <li>Auto Register (just log in with new ID)</li>
+      <li>Active GMs and fair rules</li>
+    </ul>
+  </section>
+
+  <section id="download">
+    <h2>Download & Play</h2>
+    <p>Follow the links below to get started:</p>
+    <ul>
+      <li><a class="button" href="https://yourdomain.com/client.zip">Download Client</a></li>
+      <li><a class="button" href="https://yourdomain.com/patch.zip">Download Patch</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    &copy; 2025 Frost Interlude. All rights reserved. | Designed by Lefteris Nasioulis
+  </footer>
+</body>
+</html>
